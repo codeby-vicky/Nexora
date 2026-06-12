@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #1e1e1e;
+    color: white;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    background: #252526;
+    padding: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background: #007acc;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Explorer */
+.explorer {
+    width: 220px;
+    background: #1f1f1f;
+    padding: 10px;
+    border-right: 1px solid #333;
+    overflow-y: auto;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Editor */
+.editor {
+    width: 350px;
+    background: #1e1e1e;
+    border-left: 1px solid #333;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+/* Panels */
+.panel {
+    display: none;
+}
+
+.panel.active {
+    display: block;
+}
+
+/* Chat */
+.chat-box {
+    height: 70vh;
+    overflow-y: auto;
+    background: #2d2d2d;
+    padding: 10px;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+}
+
+/* File Explorer */
+.file {
+    padding: 6px;
+    cursor: pointer;
+}
+
+.file:hover {
+    background: #333;
+}
+
+.folder {
+    font-weight: bold;
+    margin-top: 8px;
+}

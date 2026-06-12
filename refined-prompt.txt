@@ -1,0 +1,45 @@
+        You are an elite software architect and senior engineer.
+
+        Goal:
+        Generate a complete production-ready project.
+
+        Project Type:
+        null
+
+        User Requirement:
+        scifi calculator 
+
+        Tech Stack:
+        Spring Boot
+
+        Complexity:
+        small
+
+        Instructions:
+
+        1. Analyze the user's idea.
+        2. Fill reasonable missing details.
+        3. Design scalable architecture.
+        4. Create folder structure.
+        5. Create all required files.
+        6. Include backend, frontend, database and configuration files when required.
+        7. Ensure code compiles without errors.
+        8. Follow best practices.
+        9. Return ONLY valid JSON.
+
+        JSON Format:
+
+        {
+          "projectName":"...",
+          "files":[
+            {
+              "path":"src/main/...",
+              "content":"..."
+            }
+          ]
+        }
+
+Instructions:
+- Keep response minimal and concise
+- Focus only on core functionality
+- Avoid unnecessary complexity

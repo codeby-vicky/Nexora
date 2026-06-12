@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora</title>
+
+    <link rel="stylesheet" href="/css/dashboard.css">
+    <link rel="icon" href="/favicon.ico">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <h1>Nexora</h1>
+            <span>AI Engineering Platform</span>
+        </div>
+
+        <nav>
+
+            <button onclick="switchPanel('chat')">
+                💬 AI Chat
+            </button>
+
+            <button onclick="switchPanel('builder')">
+                🚀 Project Builder
+            </button>
+
+            <button onclick="switchPanel('projects')">
+                📁 Projects
+            </button>
+
+        </nav>
+
+        <div class="user-card">
+
+            <h4 id="userEmail">
+                Loading...
+            </h4>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Workspace -->
+    <main class="workspace">
+
+        <!-- CHAT -->
+        <section id="chatPanel" class="panel active">
+
+            <div class="panel-header">
+                AI Chat
+            </div>
+
+            <div id="chatMessages" class="chat-messages"></div>
+
+            <div class="chat-input">
+
+                <input
+                        id="chatInput"
+                        placeholder="Ask Nexora anything...">
+
+                <select id="complexity">
+                    <option value="simple">Simple</option>
+                    <option value="medium">Medium</option>
+                    <option value="complex">Complex</option>
+                </select>
+
+                <button onclick="sendChat()">
+                    Send
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- BUILDER -->
+        <section id="builderPanel" class="panel">
+
+            <div class="panel-header">
+                Project Builder
+            </div>
+
+            <input
+                    id="idea"
+                    class="builder-input"
+                    placeholder="Describe your project idea...">
+
+            <select id="tech">
+                <option>Spring Boot</option>
+                <option>React</option>
+                <option>Full Stack</option>
+            </select>
+
+            <select id="builderComplexity">
+                <option value="small">Small</option>
+                <option value="medium">Medium</option>
+                <option value="advanced">Advanced</option>
+            </select>
+
+            <button onclick="generateProject()">
+                Generate Project
+            </button>
+
+            <div id="generationStatus"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Right Panel -->
+    <aside class="right-panel">
+
+        <h3>Build Status</h3>
+
+        <div id="buildLog">
+
+            Waiting for project generation...
+
+        </div>
+
+        <h3>Explorer</h3>
+
+        <div id="fileTree"></div>
+
+    </aside>
+
+</div>
+
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>

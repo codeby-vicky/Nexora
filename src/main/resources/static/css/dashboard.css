@@ -1,0 +1,184 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+    height:100vh;
+}
+
+.dashboard{
+    display:flex;
+    height:100vh;
+}
+
+.sidebar{
+
+    width:260px;
+
+    background:#111827;
+
+    border-right:1px solid #1f2937;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:20px;
+}
+
+.brand h1{
+    color:#60a5fa;
+}
+
+.brand span{
+    color:#94a3b8;
+}
+
+.sidebar nav{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.sidebar button{
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:#1e293b;
+
+    color:white;
+}
+
+.workspace{
+    flex:1;
+    padding:20px;
+}
+
+.right-panel{
+
+    width:300px;
+
+    background:#111827;
+
+    border-left:1px solid #1f2937;
+
+    padding:20px;
+}
+
+.panel{
+    display:none;
+}
+
+.panel.active{
+    display:block;
+}
+
+.panel-header{
+
+    font-size:24px;
+
+    margin-bottom:20px;
+}
+
+.chat-messages{
+
+    height:70vh;
+
+    overflow:auto;
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:15px;
+}
+
+.chat-input{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:15px;
+}
+
+.chat-input input{
+
+    flex:1;
+
+    padding:12px;
+}
+
+.builder-input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:15px;
+}
+
+#generationStatus{
+
+    margin-top:20px;
+
+    background:#1e293b;
+
+    padding:15px;
+
+    border-radius:12px;
+}
+
+#fileTree{
+
+    margin-top:15px;
+}
+
+.status-card{
+    background:#16233f;
+    border-radius:12px;
+    padding:18px;
+    margin-top:15px;
+}
+
+.status-title{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.progress-bar{
+    width:100%;
+    height:10px;
+    background:#0d1528;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    background:linear-gradient(
+            90deg,
+            #00d4ff,
+            #3b82f6
+    );
+    transition:0.5s;
+}
+
+.status-percent{
+    margin-top:8px;
+    font-size:13px;
+    color:#9ca3af;
+}
